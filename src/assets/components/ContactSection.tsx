@@ -2,9 +2,9 @@ import React, { useRef } from "react";
 import { motion } from "framer-motion";
 import { Toaster, toast } from "react-hot-toast";
 import emailjs from "@emailjs/browser";
-import { FaWhatsapp, FaEnvelope, FaLinkedin } from "react-icons/fa";
+import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 
-const formVariants = {
+const formVariants= {
   hidden: { opacity: 0, y: 20 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
 };

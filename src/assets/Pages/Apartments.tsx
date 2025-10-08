@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import ContactSection from "../components/ContactSection";
-import Footer from "../components/Footer"; // Assuming you have a Footer component
+
 import apartment1 from "../img/AK_Kit.webp"; // Replace with your images
 import apartment2 from "../img/AK_B.webp";
 import apartment3 from "../img/AK_POOL.webp";
