@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0b;
+  --surface: #111111;
+  --text: #efefef;
+  --muted: #9ba6a6;
+  --primary: #015c6f;
+}
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.shadow-custom {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Deeper shadow for more depth */
+}
