@@ -4,10 +4,12 @@ import { motion } from "framer-motion";
 import ServicesSection from "../components/ServicesSection";
 import ContactSection from "../components/ContactSection";
 import heroImage from "../img/background.webp"; // Your splash image
+import {easeOut } from "framer-motion";
+
 
 const heroVariants = {
   hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: easeOut } },
 };
 
 const buttonVariants = {

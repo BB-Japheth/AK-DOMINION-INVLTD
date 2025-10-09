@@ -8,6 +8,7 @@ import realEstateImage from '../img/Real_Estate.webp';
 import commerceImage from '../img/ecommerce.jpg';
 import backgroundImage from '../img/logo.jpeg'; // Single background image
 
+
 interface Service {
   title: string;
   description: string;

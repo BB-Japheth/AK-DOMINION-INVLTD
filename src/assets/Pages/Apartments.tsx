@@ -5,13 +5,14 @@ import ContactSection from "../components/ContactSection";
 import apartment1 from "../img/AK_Kit.webp"; // Replace with your images
 import apartment2 from "../img/AK_B.webp";
 import apartment3 from "../img/AK_POOL.webp";
+import { easeOut } from "framer-motion";
 
 // Slideshow images
 const slideshowImages = [apartment1, apartment2, apartment3];
 
 const heroVariants = {
   hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: easeOut } },
 };
 
 const slideVariants = {
@@ -22,7 +23,7 @@ const slideVariants = {
 
 const cardVariants = {
   hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: easeOut } },
 };
 
 interface Apartment {

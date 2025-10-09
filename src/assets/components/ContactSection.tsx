@@ -3,10 +3,12 @@ import { motion } from "framer-motion";
 import { Toaster, toast } from "react-hot-toast";
 import emailjs from "@emailjs/browser";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
+import {easeOut} from "framer-motion";
+
 
 const formVariants= {
   hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: easeOut } },
 };
 
 const inputVariants = {
@@ -23,7 +25,7 @@ const buttonVariants = {
   tap: { scale: 0.95 },
   pulse: {
     scale: [1, 1.02, 1],
-    transition: { duration: 1.5, repeat: Infinity, ease: "easeInOut" },
+    transition: { duration: 1.5, repeat: Infinity, ease: easeOut },
   },
 };
 
